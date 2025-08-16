@@ -27,17 +27,11 @@ export default function SignUp() {
     console.log("Form submitted:", formData);
   };
 
-  const handleGoogleSignUp = () => {
-    console.log("Google sign up clicked");
-  };
-
   return (
     <div className="min-h-screen flex flex-col">
-
       <Header />
 
       <div className="flex flex-col md:flex-row items-center md:items-start gap-40 py-12">
-
         <div className="flex">
           <Image
             src="/Images/SideImage.png"
@@ -48,7 +42,7 @@ export default function SignUp() {
           />
         </div>
 
-        <div className="flex-1 flex items-center  p-8 lg:p-16 bg-white">
+        <div className="flex-1 flex items-center p-8 lg:p-16 bg-white">
           <div className="w-full max-w-md">
             <div className="space-y-8">
               <div className="text-center lg:text-left">
@@ -98,7 +92,7 @@ export default function SignUp() {
                 </div>
               </form>
               <div className="text-center">
-                <span className="text-gray-600">Don't have an account? </span>
+                <span className="text-gray-600">Don&#39;t have an account? </span>
                 <Link href="/signup" className="text-black font-medium underline hover:no-underline">
                   Create account
                 </Link>

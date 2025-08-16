@@ -129,15 +129,13 @@ export function FlashSales() {
 
     return (
         <div className="max-w-7xl mx-auto px-4 py-12">
-
             <div className="flex items-center gap-4 mb-6">
                 <div className="w-5 h-10 bg-red-800 rounded-sm"></div>
-                <span className="text-red-800 font-semibold">Today's</span>
+                <span className="text-red-800 font-semibold">Today&#39;s</span>
             </div>
             <div className="flex items-end justify-between mb-8">
                 <div className="flex items-end gap-12">
                     <h2 className="text-4xl font-semibold text-black">Flash Sales</h2>
-
                     <div className="flex items-center gap-4">
                         <div className="text-center">
                             <div className="text-sm text-black mb-1">Days</div>
@@ -160,7 +158,6 @@ export function FlashSales() {
                         </div>
                     </div>
                 </div>
-
                 <div className="flex gap-2">
                     <button
                         onClick={prevSlide}
@@ -178,17 +175,13 @@ export function FlashSales() {
                     </button>
                 </div>
             </div>
-
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
                 {getCurrentProducts().map((product) => (
                     <div key={product.id} className="group cursor-pointer">
-
                         <div className="relative bg-gray-200 rounded-sm p-8 mb-4 h-64 flex items-center justify-center">
-
                             <div className="absolute top-3 left-3 bg-red-800 text-white px-3 py-1 rounded-sm text-sm">
                                 -{product.discount}%
                             </div>
-
                             <div className="absolute top-3 right-3 flex flex-col gap-2">
                                 <button className="w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm hover:bg-red-800 hover:text-white transition-colors">
                                     <Heart className="h-4 w-4" />
@@ -197,7 +190,6 @@ export function FlashSales() {
                                     <Eye className="h-4 w-4" />
                                 </button>
                             </div>
-
                             <div className="w-32 h-32 rounded-lg flex items-center justify-center overflow-hidden">
                                 <Image
                                     src={product.image}
@@ -208,12 +200,10 @@ export function FlashSales() {
                                     priority={true}
                                 />
                             </div>
-
                             <button className="absolute bottom-0 left-0 right-0 bg-black text-white py-2 opacity-0 group-hover:opacity-100 transition-opacity">
                                 Add To Cart
                             </button>
                         </div>
-
                         <div className="space-y-2">
                             <h3 className="font-medium text-black">{product.name}</h3>
                             <div className="flex items-center gap-3">
@@ -236,7 +226,6 @@ export function FlashSales() {
                     </div>
                 ))}
             </div>
-
             <div className="flex justify-center gap-3 mb-8">
                 {[...Array(maxSlides)].map((_, index) => (
                     <button
@@ -247,7 +236,6 @@ export function FlashSales() {
                     />
                 ))}
             </div>
-
             <div className="text-center">
                 <button className="bg-red-800 text-white px-12 py-3 rounded-sm hover:bg-red-hover transition-colors">
                     View All Products

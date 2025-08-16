@@ -1,5 +1,7 @@
-
+"use client";
+import Image from "next/image";
 import { Send, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
+
 export function Footer() {
   return (
     <footer className="bg-black text-white">
@@ -57,14 +59,15 @@ export function Footer() {
             <h3 className="text-xl font-medium mb-6">Download App</h3>
             <div className="space-y-4">
               <p className="text-gray-300 text-sm">Save $3 with App New User Only</p>
-
               <div className="flex gap-4">
-
-
                 <div className="w-20 h-20 bg-white rounded-sm flex items-center justify-center">
-                  <img src={"/Images/qrcode.png"}></img>
+                  <Image 
+                    src={"/Images/qrcode.png"}
+                    alt="QR Code"
+                    width={80}
+                    height={80}
+                  />
                 </div>
-
                 <div className="space-y-2">
                   <div className="w-28 h-10 bg-gray-800 rounded border border-gray-600 flex items-center justify-center">
                     <span className="text-xs text-white">Google Play</span>
@@ -74,7 +77,6 @@ export function Footer() {
                   </div>
                 </div>
               </div>
-
               <div className="flex gap-6 pt-4">
                 <Facebook className="h-6 w-6 text-white hover:text-blue-400 cursor-pointer transition-colors" />
                 <Twitter className="h-6 w-6 text-white hover:text-blue-400 cursor-pointer transition-colors" />

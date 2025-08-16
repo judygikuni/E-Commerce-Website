@@ -4,7 +4,6 @@ import Image from "next/image";
 export function NewArrival() {
   return (
     <div className="max-w-7xl mx-auto px-4 py-12">
-
       <div className="flex items-center gap-4 mb-6">
         <div className="w-5 h-10 bg-red-800 rounded-sm"></div>
         <span className="text-red-800 font-semibold">Featured</span>
@@ -15,17 +14,14 @@ export function NewArrival() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-
         <div className="bg-black text-white rounded-sm p-8 relative overflow-hidden h-[600px] flex flex-col justify-end">
-
           <div className="absolute inset-0 flex items-center justify-center">
-
             <Image
               src="/Images/playstation4-removebg-preview.png"
               alt="PlayStation 5"
               width={320}
               height={320}
-              className="w-120 h-120"
+              className="object-contain"
               priority={true}
             />
           </div>
@@ -41,21 +37,19 @@ export function NewArrival() {
         </div>
 
         <div className="grid grid-rows-2 gap-6">
-
           <div className="bg-black text-white rounded-sm p-8 relative overflow-hidden h-[285px] flex items-end">
-
             <div className="absolute right-8 top-8 bottom-8 w-48 flex items-center justify-center">
               <Image
                 src="/Images/g1-removebg-preview.png"
-                alt="Women's Collection"
+                alt="Women&#39;s Collection"
                 width={350}
                 height={224}
-                className="w-100 h-71"
+                className="object-contain"
                 priority={true}
               />
             </div>
             <div className="relative z-10 max-w-xs">
-              <h3 className="text-2xl font-semibold mb-4">Women's Collections</h3>
+              <h3 className="text-2xl font-semibold mb-4">Women&#39;s Collections</h3>
               <p className="text-gray-300 mb-4 leading-relaxed">
                 Featured woman collections that give you another vibe.
               </p>
@@ -66,16 +60,14 @@ export function NewArrival() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-
             <div className="bg-black text-white rounded-sm p-6 relative overflow-hidden h-[285px] flex flex-col justify-end">
-
               <div className="absolute top-20 left-1/2 transform -translate-x-1/2 w-32 h-32 flex items-center justify-center">
                 <Image
                   src="/Images/i3-removebg-preview.png"
                   alt="Speakers"
                   width={128}
                   height={128}
-                  className="w-70 h-40"
+                  className="object-contain"
                   priority={true}
                 />
               </div>
@@ -91,14 +83,13 @@ export function NewArrival() {
             </div>
 
             <div className="bg-black text-white rounded-sm p-6 relative overflow-hidden h-[285px] flex flex-col justify-end">
-
               <div className="absolute top-20 left-1/2 transform -translate-x-1/2 w-32 h-32 flex items-center justify-center">
                 <Image
                   src="/Images/im4l-removebg-preview.png"
                   alt="Perfume"
                   width={128}
                   height={128}
-                  className="w-90 h-60"
+                  className="object-contain"
                   priority={true}
                 />
               </div>
