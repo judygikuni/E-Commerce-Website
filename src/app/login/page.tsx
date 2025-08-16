@@ -33,11 +33,11 @@ export default function SignUp() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      {/* Shared Header */}
+
       <Header />
 
       <div className="flex flex-col md:flex-row items-center md:items-start gap-40 py-12">
-        {/* Left Side - Image */}
+
         <div className="flex">
           <Image
             src="/Images/SideImage.png"
@@ -107,7 +107,7 @@ export default function SignUp() {
           </div>
         </div>
       </div>
-      {/* Footer */}
+
       <Footer />
     </div>
   );

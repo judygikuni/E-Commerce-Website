@@ -3,7 +3,7 @@ import { Search, Heart, ShoppingCart, User } from "lucide-react";
 export function Header() {
   return (
     <div className="w-full">
-      {/* Top banner */}
+
       <div className="bg-black text-white text-sm py-3 px-4">
         <div className="max-w-7xl mx-auto flex justify-center items-center">
           <span>Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!</span>
@@ -15,14 +15,14 @@ export function Header() {
           </div>
         </div>
       </div>
-      {/* Main header */}
+
       <div className="border-b border-gray-200 py-4 px-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          {/* Logo */}
+
           <Link href="/" className="text-2xl font-bold text-black">
             Exclusive
           </Link>
-          {/* Navigation */}
+
           <nav className="hidden md:flex items-center space-x-12">
             <Link href="/" className="text-black hover:underline">
               Home
@@ -37,9 +37,9 @@ export function Header() {
               Sign Up
             </Link>
           </nav>
-          {/* Search and icons */}
+
           <div className="flex items-center space-x-4">
-            {/* Search bar */}
+
             <div className="relative hidden sm:block">
               <input
                 type="text"
@@ -48,7 +48,7 @@ export function Header() {
               />
               <Search className="absolute right-3 top-2.5 h-4 w-4 text-gray-600" />
             </div>
-            {/* Icons */}
+
             <div className="flex items-center space-x-4">
               <button className="p-1">
                 <Heart className="h-6 w-6 text-black" />

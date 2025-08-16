@@ -22,7 +22,7 @@ export function Footer() {
               </div>
             </div>
           </div>
-          {/* Support Column */}
+
           <div className="space-y-4">
             <h3 className="text-xl font-medium mb-6">Support</h3>
             <div className="space-y-4 text-gray-300">
@@ -31,7 +31,7 @@ export function Footer() {
               <p>+88015-88888-9999</p>
             </div>
           </div>
-          {/* Account Column */}
+
           <div className="space-y-4">
             <h3 className="text-xl font-medium mb-6">Account</h3>
             <div className="space-y-3">
@@ -42,7 +42,7 @@ export function Footer() {
               <a href="#" className="block text-gray-300 hover:text-white transition-colors">Shop</a>
             </div>
           </div>
-          {/* Quick Link Column */}
+
           <div className="space-y-4">
             <h3 className="text-xl font-medium mb-6">Quick Link</h3>
             <div className="space-y-3">
@@ -52,19 +52,19 @@ export function Footer() {
               <a href="#" className="block text-gray-300 hover:text-white transition-colors">Contact</a>
             </div>
           </div>
-          {/* Download App Column */}
+
           <div className="space-y-4">
             <h3 className="text-xl font-medium mb-6">Download App</h3>
             <div className="space-y-4">
               <p className="text-gray-300 text-sm">Save $3 with App New User Only</p>
-              {/* QR Code and App Store Links */}
+
               <div className="flex gap-4">
-                {/* QR Code */}
-                
+
+
                 <div className="w-20 h-20 bg-white rounded-sm flex items-center justify-center">
                   <img src={"/Images/qrcode.png"}></img>
                 </div>
-                {/* App Store Buttons */}
+
                 <div className="space-y-2">
                   <div className="w-28 h-10 bg-gray-800 rounded border border-gray-600 flex items-center justify-center">
                     <span className="text-xs text-white">Google Play</span>
@@ -74,7 +74,7 @@ export function Footer() {
                   </div>
                 </div>
               </div>
-              {/* Social Media Icons */}
+
               <div className="flex gap-6 pt-4">
                 <Facebook className="h-6 w-6 text-white hover:text-blue-400 cursor-pointer transition-colors" />
                 <Twitter className="h-6 w-6 text-white hover:text-blue-400 cursor-pointer transition-colors" />
@@ -85,7 +85,7 @@ export function Footer() {
           </div>
         </div>
       </div>
-      {/* Bottom Copyright */}
+
       <div className="border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-4 py-4">
           <div className="text-center text-gray-400">
