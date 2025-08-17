@@ -1,7 +1,8 @@
 "use client";
+import React from "react";
 import Image from "next/image";
 
-export function NewArrival() {
+export default function NewArrival() {
   return (
     <div className="max-w-7xl mx-auto px-4 py-12">
       <div className="flex items-center gap-4 mb-6">
@@ -17,7 +18,7 @@ export function NewArrival() {
         <div className="bg-black text-white rounded-sm p-8 relative overflow-hidden h-[600px] flex flex-col justify-end">
           <div className="absolute inset-0 flex items-center justify-center">
             <Image
-              src="/Images/ps5-slim-goedkope-playstation_large 1.png"
+              src="/images/ps5-slim-goedkope-playstation_large 1.png"
               alt="PlayStation 5"
               width={500}
               height={320}
@@ -40,7 +41,7 @@ export function NewArrival() {
           <div className="bg-black text-white rounded-sm p-8 relative overflow-hidden h-[285px] flex items-end">
             <div className="absolute right-1 top-8 bottom-8 w-120 flex items-center justify-center">
               <Image
-                src="/Images/attractive-woman-wearing-hat-posing-black-background 1.png"
+                src="/images/attractive-woman-wearing-hat-posing-black-background 1.png"
                 alt="Women&#39;s Collection"
                 width={780}
                 height={224}
@@ -63,7 +64,7 @@ export function NewArrival() {
             <div className="bg-black text-white rounded-sm p-6 relative overflow-hidden h-[285px] flex flex-col justify-end">
               <div className="absolute top-20 left-1/2 transform -translate-x-1/2 w-50 h-30 flex items-center justify-center">
                 <Image
-                  src="/Images/69-694768_amazon-echo-png-clipart-transparent-amazon-echo-png 1.png"
+                  src="/images/69-694768_amazon-echo-png-clipart-transparent-amazon-echo-png 1.png"
                   alt="Speakers"
                   width={208}
                   height={128}
@@ -85,7 +86,7 @@ export function NewArrival() {
             <div className="bg-black text-white rounded-sm p-6 relative overflow-hidden h-[285px] flex flex-col justify-end">
               <div className="absolute top-20 left-1/2 transform -translate-x-1/2 w-57 h-35 flex items-center justify-center">
                 <Image
-                  src="/Images/im4l-removebg-preview.png"
+                  src="/images/im4l-removebg-preview.png"
                   alt="Perfume"
                   width={258}
                   height={128}

@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import React from "react";
 import { Send, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
 
 export function Footer() {
@@ -62,31 +63,27 @@ export function Footer() {
               <div className="flex gap-4">
                 <div className="w-20 h-20 bg-white rounded-sm flex items-center justify-center">
                   <Image 
-                    src={"/Images/qrcode.png"}
+                    src={"/images/qrcode.png"}
                     alt="QR Code"
                     width={80}
                     height={80}
                   />
                 </div>
                 <div className="space-y-1">
-                  <div className="w-28 h-10 flex items-center justify-center">
+                  <div className="w-28 h-10 flex items-center">
                     <Image
-                        src="/Images/png-transparent-google-play-store-logo-google-play-app-store-android-wallets-text-label-logo.png"
+                        src="/images/png-transparent-google-play-store-logo-google-play-app-store-android-wallets-text-label-logo.png"
                         alt="Download on Google Play Store"
                         width={122}
                         height={40}
-                      />
-                    <span className="text-xs text-white"></span>
-                  </div>
-                  <div className="w-28 h-10 flex items-center justify-center">
+                    />                  </div>
+                  <div className="w-30 h-10 flex items-center">
                     <Image
-                      src="/Images/download-appstore.png"
+                      src="/images/download-appstore.png"
                       alt="Get it on the App Store"
                       width={112}
                       height={40}
-                    />
-                    <span className="text-xs text-white"></span>
-                  </div>
+                    />                  </div>
                 </div>
               </div>
               <div className="flex gap-6 pt-4">

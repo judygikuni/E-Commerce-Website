@@ -1,15 +1,14 @@
-
-import { Footer } from "./shared-components/footer";
-
-import { Header } from "./shared-components/header";
-import { Hero } from "./home/hero";
-import { FlashSales } from "./home/flashsale";
-import { Categories } from "./home/category";
-import { BestSelling } from "./home/bestselling";
-import { NewArrival } from "./home/newarrival";
-import { ServiceFeatures } from "./home/servicefeatures";
-import { MusicExperience } from "./home/musicexperience";
-import { OurProducts } from "./home/ourproducts";
+import React from "react";
+import { Footer } from "./shared-components/Footer";
+import Header from "./shared-components/SignUpHeader";
+import Hero from "./home/Hero/page";
+import { FlashSales } from "./home/FlashSale/page";
+import Categories from "./home/Categories/page";
+import BestSelling from "./home/BestSelling/page";
+import NewArrival from "./home/NewArrival/page";
+import ServiceFeatures from "./home/ServiceFeatures/page";
+import MusicExperience from "./home/MusicExperience/page";
+import OurProducts from "./home/OurProducts/page";
 
 export default function Home() {
   return (

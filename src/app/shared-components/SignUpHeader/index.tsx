@@ -1,8 +1,11 @@
+"use client";
+import React from "react";
 import Link from "next/link";
-import { Search, Heart, ShoppingCart, User } from "lucide-react";
+import { Search } from "lucide-react";
+
 export function Header() {
   return (
-    <div className="w-full">
+    <div className="w-full" data-testid="signup-header">
       <div className="bg-black text-white text-sm py-3 px-4">
         <div className="max-w-7xl mx-auto flex justify-center items-center">
           <span>Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!</span>
@@ -17,11 +20,9 @@ export function Header() {
 
       <div className="border-b border-gray-200 py-4 px-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-
           <Link href="/" className="text-2xl font-bold text-black">
             Exclusive
           </Link>
-
           <nav className="hidden md:flex items-center space-x-12">
             <Link href="/" className="text-black hover:underline">
               Home
@@ -36,9 +37,7 @@ export function Header() {
               Sign Up
             </Link>
           </nav>
-
           <div className="flex items-center space-x-4">
-
             <div className="relative hidden sm:block">
               <input
                 type="text"
@@ -47,10 +46,11 @@ export function Header() {
               />
               <Search className="absolute right-3 top-2.5 h-4 w-4 text-gray-600" />
             </div>
-
           </div>
         </div>
       </div>
     </div>
   );
 }
+
+export default Header;

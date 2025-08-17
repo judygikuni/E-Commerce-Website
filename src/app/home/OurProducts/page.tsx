@@ -1,8 +1,9 @@
 "use client";
+import React from "react";
 import Image from "next/image";
 import { Heart, Eye, Star } from "lucide-react";
 
-export function OurProducts() {
+export default function OurProducts() {
   const products = [
     {
       id: 1,
@@ -10,7 +11,7 @@ export function OurProducts() {
       price: 100,
       rating: 3,
       reviews: 35,
-      image: "/Images/71RdoeXxtrL1.png",
+      image: "/images/71RdoeXxtrL1.png",
       isNew: false,
       colors: ["#FB1314", "#DB4444"]
     },
@@ -20,7 +21,7 @@ export function OurProducts() {
       price: 360,
       rating: 4,
       reviews: 95,
-      image: "/Images/eos-250d-03-500x500 1.png",
+      image: "/images/eos-250d-03-500x500 1.png",
       isNew: false,
       colors: null
     },
@@ -30,7 +31,7 @@ export function OurProducts() {
       price: 700,
       rating: 5,
       reviews: 325,
-      image: "/Images/ideapad-gaming-3i-01-500x500 1.png",
+      image: "/images/ideapad-gaming-3i-01-500x500 1.png",
       isNew: false,
       colors: null
     },
@@ -40,7 +41,7 @@ export function OurProducts() {
       price: 500,
       rating: 4,
       reviews: 145,
-      image: "/Images/curology-j7pKVQrTUsM-unsplash 1.png",
+      image: "/images/curology-j7pKVQrTUsM-unsplash 1.png",
       isNew: false,
       colors: null
     },
@@ -50,7 +51,7 @@ export function OurProducts() {
       price: 960,
       rating: 5,
       reviews: 65,
-      image: "/Images/New-Mercedes-Benz-Gtr-Licensed-Ride-on-Car-Kids-Electric-Toy-Car 1.png",
+      image: "/images/New-Mercedes-Benz-Gtr-Licensed-Ride-on-Car-Kids-Electric-Toy-Car 1.png",
       isNew: true,
       colors: ["#EEFF61", "#FB1314"]
     },
@@ -60,7 +61,7 @@ export function OurProducts() {
       price: 1160,
       rating: 5,
       reviews: 35,
-      image: "/Images/Copa_Sense 1.png",
+      image: "/images/Copa_Sense 1.png",
       isNew: false,
       colors: ["#EEFF61", "#FB1314"]
     },
@@ -70,7 +71,7 @@ export function OurProducts() {
       price: 660,
       rating: 4,
       reviews: 55,
-      image: "/Images/GP11_PRD3 1.png",
+      image: "/images/GP11_PRD3 1.png",
       isNew: true,
       colors: ["#000000", "#FB1314"]
     },
@@ -80,11 +81,12 @@ export function OurProducts() {
       price: 660,
       rating: 4,
       reviews: 55,
-      image: "/Images/698717_Z8A1X_3475_001_100_0000_Light-Reversible-quilted-satin-jacket 1.png",
+      image: "/images/698717_Z8A1X_3475_001_100_0000_Light-Reversible-quilted-satin-jacket 1.png",
       isNew: false,
       colors: ["#184A48", "#FB1314"]
     }
   ];
+
   return (
     <div className="max-w-7xl mx-auto px-4 py-12">
       <div className="flex items-center gap-4 mb-6">
@@ -99,9 +101,7 @@ export function OurProducts() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
         {products.map((product) => (
           <div key={product.id} className="group cursor-pointer">
-
             <div className="relative bg-gray-200 rounded-sm p-8 mb-4 h-64 flex items-center justify-center">
-
               {product.isNew && (
                 <div className="absolute top-3 left-3 bg-green-500 text-white px-3 py-1 rounded-sm text-sm">
                   NEW
@@ -117,7 +117,7 @@ export function OurProducts() {
                 </button>
               </div>
 
-              <div className="w-39 h-60  rounded-lg flex items-center justify-center overflow-hidden">
+              <div className="w-39 h-60 rounded-lg flex items-center justify-center overflow-hidden">
                 <Image
                   src={product.image}
                   alt={product.name}
@@ -155,6 +155,7 @@ export function OurProducts() {
                   {product.colors.map((color, index) => (
                     <div
                       key={index}
+                      className="w-5 h-5 rounded-full border-2 border-gray-300"
                       style={{ backgroundColor: color }}
                     />
                   ))}

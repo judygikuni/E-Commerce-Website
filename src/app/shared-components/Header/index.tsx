@@ -1,5 +1,7 @@
 import Link from "next/link";
+import React from "react";
 import { Search, Heart, ShoppingCart, User } from "lucide-react";
+
 export function Header() {
   return (
     <div className="w-full">
