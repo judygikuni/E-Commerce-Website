@@ -68,12 +68,24 @@ export function Footer() {
                     height={80}
                   />
                 </div>
-                <div className="space-y-2">
-                  <div className="w-28 h-10 bg-gray-800 rounded border border-gray-600 flex items-center justify-center">
-                    <span className="text-xs text-white">Google Play</span>
+                <div className="space-y-1">
+                  <div className="w-28 h-10 flex items-center justify-center">
+                    <Image
+                        src="/Images/png-transparent-google-play-store-logo-google-play-app-store-android-wallets-text-label-logo.png"
+                        alt="Download on Google Play Store"
+                        width={122}
+                        height={40}
+                      />
+                    <span className="text-xs text-white"></span>
                   </div>
-                  <div className="w-28 h-10 bg-gray-800 rounded border border-gray-600 flex items-center justify-center">
-                    <span className="text-xs text-white">App Store</span>
+                  <div className="w-28 h-10 flex items-center justify-center">
+                    <Image
+                      src="/Images/download-appstore.png"
+                      alt="Get it on the App Store"
+                      width={112}
+                      height={40}
+                    />
+                    <span className="text-xs text-white"></span>
                   </div>
                 </div>
               </div>

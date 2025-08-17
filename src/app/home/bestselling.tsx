@@ -11,7 +11,7 @@ export function BestSelling() {
             originalPrice: 360,
             rating: 5,
             reviews: 65,
-            Image: "/Images/pinkjacket-removebg-preview.png"
+            Image: "/Images/672462_ZAH9D_5626_002_100_0000_Light-The-North-Face-x-Gucci-coat 1.png"
         },
         {
             id: 2,
@@ -20,7 +20,7 @@ export function BestSelling() {
             originalPrice: 1160,
             rating: 4,
             reviews: 65,
-            Image: "/Images/gucci_bag-removebg-preview.png"
+            Image: "/Images/547953_9C2ST_8746_001_082_0000_Light-Gucci-Savoy-medium-duffle-bag 1.png"
         },
         {
             id: 3,
@@ -29,7 +29,7 @@ export function BestSelling() {
             originalPrice: 170,
             rating: 4,
             reviews: 65,
-            Image: "/Images/soundsystem-removebg-preview.png"
+            Image: "/Images/gammaxx-l240-argb-1-500x500 1.png"
         },
         {
             id: 4,
@@ -38,7 +38,7 @@ export function BestSelling() {
             originalPrice: null,
             rating: 5,
             reviews: 65,
-            Image: "/Images/shelf-removebg-preview.png"
+            Image: "/Images/sam-moghadam-khamseh-L_7MQsHl_aU-unsplash 1.png"
         }
     ];
     return (
@@ -66,13 +66,13 @@ export function BestSelling() {
                                 </button>
                             </div>
 
-                            <div className="w-50 h-50  rounded-lg flex items-center justify-center overflow-hidden">
+                            <div className="w-75 h-60  rounded-lg flex items-center justify-center overflow-hidden">
                                 <Image
                                     src={product.Image}
                                     alt={product.name}
-                                    width={100}
+                                    width={390}
                                     height={100}
-                                    className="object-contain"
+                                    className=""
                                 />
                             </div>
 

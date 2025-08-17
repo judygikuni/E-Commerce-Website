@@ -1,5 +1,5 @@
 "use client";
-import { ArrowRight, Apple } from "lucide-react";
+import { ArrowRight, Apple, AppleIcon } from "lucide-react";
 import Image from "next/image";
 
 export function Hero() {
@@ -40,7 +40,13 @@ export function Hero() {
 
                         <div className="flex-1 p-12">
                             <div className="flex items-center gap-2 mb-6">
-                                <Apple className="h-8 w-8" />
+                                < Image 
+                                    src ="/Images/1200px-Apple_gray_logo 1.png" 
+                                    alt="Apple Logo" 
+                                    width={32}
+                                    height={32}
+                                    className="h-9 w-8" 
+                                    />
                                 <span className="text-lg">iPhone 14 Series</span>
                             </div>
                             <h1 className="text-5xl font-semibold mb-6 leading-tight">
@@ -61,13 +67,13 @@ export function Hero() {
                                 alt="iPhone 14 Series"
                                 width={1000}
                                 height={1000}
-                                className="w-200 h-200 object-contain"
+                                className="w-110 h-80"
                                 priority={true}
                             />
                         </div>
                     </div>
 
-                    <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex gap-3">
+                    <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex gap-3">
                         {[...Array(5)].map((_, index) => (
                             <div
                                 key={index}

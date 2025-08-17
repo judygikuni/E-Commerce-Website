@@ -10,7 +10,7 @@ export function OurProducts() {
       price: 100,
       rating: 3,
       reviews: 35,
-      image: "/Images/OP1-removebg-preview.png",
+      image: "/Images/71RdoeXxtrL1.png",
       isNew: false,
       colors: ["#FB1314", "#DB4444"]
     },
@@ -20,7 +20,7 @@ export function OurProducts() {
       price: 360,
       rating: 4,
       reviews: 95,
-      image: "/Images/OP2-removebg-preview.png",
+      image: "/Images/eos-250d-03-500x500 1.png",
       isNew: false,
       colors: null
     },
@@ -30,7 +30,7 @@ export function OurProducts() {
       price: 700,
       rating: 5,
       reviews: 325,
-      image: "/Images/OP3-removebg-preview.png",
+      image: "/Images/ideapad-gaming-3i-01-500x500 1.png",
       isNew: false,
       colors: null
     },
@@ -40,7 +40,7 @@ export function OurProducts() {
       price: 500,
       rating: 4,
       reviews: 145,
-      image: "/Images/OP4-removebg-preview.png",
+      image: "/Images/curology-j7pKVQrTUsM-unsplash 1.png",
       isNew: false,
       colors: null
     },
@@ -50,7 +50,7 @@ export function OurProducts() {
       price: 960,
       rating: 5,
       reviews: 65,
-      image: "/Images/OP5-removebg-preview.png",
+      image: "/Images/New-Mercedes-Benz-Gtr-Licensed-Ride-on-Car-Kids-Electric-Toy-Car 1.png",
       isNew: true,
       colors: ["#EEFF61", "#FB1314"]
     },
@@ -60,7 +60,7 @@ export function OurProducts() {
       price: 1160,
       rating: 5,
       reviews: 35,
-      image: "/Images/OP6-removebg-preview.png",
+      image: "/Images/Copa_Sense 1.png",
       isNew: false,
       colors: ["#EEFF61", "#FB1314"]
     },
@@ -70,7 +70,7 @@ export function OurProducts() {
       price: 660,
       rating: 4,
       reviews: 55,
-      image: "/Images/OP7-removebg-preview.png",
+      image: "/Images/GP11_PRD3 1.png",
       isNew: true,
       colors: ["#000000", "#FB1314"]
     },
@@ -80,7 +80,7 @@ export function OurProducts() {
       price: 660,
       rating: 4,
       reviews: 55,
-      image: "/Images/OP8-removebg-preview.png",
+      image: "/Images/698717_Z8A1X_3475_001_100_0000_Light-Reversible-quilted-satin-jacket 1.png",
       isNew: false,
       colors: ["#184A48", "#FB1314"]
     }
@@ -117,13 +117,13 @@ export function OurProducts() {
                 </button>
               </div>
 
-              <div className="w-32 h-32  rounded-lg flex items-center justify-center overflow-hidden">
+              <div className="w-39 h-60  rounded-lg flex items-center justify-center overflow-hidden">
                 <Image
                   src={product.image}
                   alt={product.name}
-                  width={80}
-                  height={80}
-                  className="object-contain"
+                  width={220}
+                  height={100}
+                  className=""
                 />
               </div>
 
@@ -142,12 +142,12 @@ export function OurProducts() {
                   {[...Array(5)].map((_, i) => (
                     <Star
                       key={i}
-                      className={`h-4 w-4 ${i < product.rating ? 'fill-yellow-400 text-yellow-400' : 'text-gray-300'
+                      className={`h-4 w-4 ${i < product.rating ? 'fill-yellow-400 text-yellow-400' : 'text-gray-400'
                         }`}
                     />
                   ))}
                 </div>
-                <span className="text-gray-500 text-sm">({product.reviews})</span>
+                <span className="text-gray-700 text-sm">({product.reviews})</span>
               </div>
 
               {product.colors && (
@@ -155,7 +155,6 @@ export function OurProducts() {
                   {product.colors.map((color, index) => (
                     <div
                       key={index}
-                      className="w-5 h-5 rounded-full border-2 border-gray-300"
                       style={{ backgroundColor: color }}
                     />
                   ))}

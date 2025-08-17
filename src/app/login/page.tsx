@@ -7,7 +7,7 @@ import { Footer } from "../shared-components/footer";
 import { Header } from "../shared-components/signupHeader";
 import Image from "next/image";
 
-export default function SignUp() {
+export default function SignIn() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",

@@ -38,13 +38,13 @@ export function MusicExperience() {
             </button>
           </div>
 
-          <div className="flex-1 flex items-center justify-center p-12">
+          <div className="flex-1  justify-center p-12">
             <Image
-              src="/Images/JBL-removebg-preview.png"
+              src="/Images/JBL_BOOMBOX_2_HERO_020_x1 (1) 1 (1).png"
               alt="JBL Speaker"
-              width={320}
-              height={320}
-              className="w-80 h-80"
+              width={350}
+              height={350}
+              className="w-120 h-90"
               priority={true}
             />
           </div>

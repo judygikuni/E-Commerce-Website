@@ -39,7 +39,7 @@ export function FlashSales() {
             discount: 40,
             rating: 5,
             reviews: 88,
-            image: "/Images/pad.png"
+            image: "/Images/g92-2-500x500 1.png"
         },
         {
             id: 2,
@@ -49,7 +49,7 @@ export function FlashSales() {
             discount: 35,
             rating: 4,
             reviews: 75,
-            image: "/Images/keyboard.png"
+            image: "/Images/ak-900-01-500x500 1.png"
         },
         {
             id: 3,
@@ -59,7 +59,7 @@ export function FlashSales() {
             discount: 30,
             rating: 5,
             reviews: 99,
-            image: "/Images/tv.png"
+            image: "/Images/g27cq4-500x500 1.png"
         },
         {
             id: 4,
@@ -69,7 +69,7 @@ export function FlashSales() {
             discount: 25,
             rating: 4,
             reviews: 99,
-            image: "/Images/chair.png"
+            image: "/Images/sam-moghadam-khamseh-kvmdsTrGOBM-unsplash 1.png"
         },
         {
             id: 5,
@@ -79,7 +79,7 @@ export function FlashSales() {
             discount: 30,
             rating: 4,
             reviews: 156,
-            image: "/Images/chair.png"
+            image: "/Images/sam-moghadam-khamseh-kvmdsTrGOBM-unsplash 1.png"
         },
         {
             id: 6,
@@ -89,7 +89,7 @@ export function FlashSales() {
             discount: 35,
             rating: 5,
             reviews: 203,
-            image: "/Images/chair.png"
+            image: "/Images/sam-moghadam-khamseh-kvmdsTrGOBM-unsplash 1.png"
         },
         {
             id: 7,
@@ -99,7 +99,7 @@ export function FlashSales() {
             discount: 40,
             rating: 4,
             reviews: 89,
-            image: "/Images/chair.png"
+            image: "/Images/sam-moghadam-khamseh-kvmdsTrGOBM-unsplash 1.png"
         },
         {
             id: 8,
@@ -109,7 +109,7 @@ export function FlashSales() {
             discount: 28,
             rating: 5,
             reviews: 267,
-            image: "/Images/chair.png"
+            image: "/Images/sam-moghadam-khamseh-kvmdsTrGOBM-unsplash 1.png"
         }
     ];
 
@@ -190,11 +190,11 @@ export function FlashSales() {
                                     <Eye className="h-4 w-4" />
                                 </button>
                             </div>
-                            <div className="w-32 h-32 rounded-lg flex items-center justify-center overflow-hidden">
+                            <div className="w-55 h-65 rounded-lg flex items-center justify-center overflow-hidden">
                                 <Image
                                     src={product.image}
                                     alt={product.name}
-                                    width={200}
+                                    width={150}
                                     height={200}
                                     className="object-contain"
                                     priority={true}

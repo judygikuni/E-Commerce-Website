@@ -17,11 +17,11 @@ export function NewArrival() {
         <div className="bg-black text-white rounded-sm p-8 relative overflow-hidden h-[600px] flex flex-col justify-end">
           <div className="absolute inset-0 flex items-center justify-center">
             <Image
-              src="/Images/playstation4-removebg-preview.png"
+              src="/Images/ps5-slim-goedkope-playstation_large 1.png"
               alt="PlayStation 5"
-              width={320}
+              width={500}
               height={320}
-              className="object-contain"
+              className=""
               priority={true}
             />
           </div>
@@ -38,13 +38,13 @@ export function NewArrival() {
 
         <div className="grid grid-rows-2 gap-6">
           <div className="bg-black text-white rounded-sm p-8 relative overflow-hidden h-[285px] flex items-end">
-            <div className="absolute right-8 top-8 bottom-8 w-48 flex items-center justify-center">
+            <div className="absolute right-1 top-8 bottom-8 w-120 flex items-center justify-center">
               <Image
-                src="/Images/g1-removebg-preview.png"
+                src="/Images/attractive-woman-wearing-hat-posing-black-background 1.png"
                 alt="Women&#39;s Collection"
-                width={350}
+                width={780}
                 height={224}
-                className="object-contain"
+                className=""
                 priority={true}
               />
             </div>
@@ -61,11 +61,11 @@ export function NewArrival() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="bg-black text-white rounded-sm p-6 relative overflow-hidden h-[285px] flex flex-col justify-end">
-              <div className="absolute top-20 left-1/2 transform -translate-x-1/2 w-32 h-32 flex items-center justify-center">
+              <div className="absolute top-20 left-1/2 transform -translate-x-1/2 w-50 h-30 flex items-center justify-center">
                 <Image
-                  src="/Images/i3-removebg-preview.png"
+                  src="/Images/69-694768_amazon-echo-png-clipart-transparent-amazon-echo-png 1.png"
                   alt="Speakers"
-                  width={128}
+                  width={208}
                   height={128}
                   className="object-contain"
                   priority={true}
@@ -83,13 +83,13 @@ export function NewArrival() {
             </div>
 
             <div className="bg-black text-white rounded-sm p-6 relative overflow-hidden h-[285px] flex flex-col justify-end">
-              <div className="absolute top-20 left-1/2 transform -translate-x-1/2 w-32 h-32 flex items-center justify-center">
+              <div className="absolute top-20 left-1/2 transform -translate-x-1/2 w-57 h-35 flex items-center justify-center">
                 <Image
                   src="/Images/im4l-removebg-preview.png"
                   alt="Perfume"
-                  width={128}
+                  width={258}
                   height={128}
-                  className="object-contain"
+                  className=""
                   priority={true}
                 />
               </div>
